@@ -1,0 +1,57 @@
+@import url('https://fonts.googleapis.com/css?family=Lora%7CRoboto');
+
+@import url("components/container.css");
+@import url("components/airbnbpic.css");
+@import url("components/button.css");
+@import url("components/banner.css");
+@import url("components/card.css");
+
+body { 
+  font-family: "Lora", serif;
+  font-size: 20px;
+  margin: 0px;
+}
+
+h1, h2, h3 {
+  font-family: "Roboto", sans-serif;
+  font-weight: bold;
+}
+
+a {
+text-decoration: none;
+}
+
+h2 {
+    text-align: center; 
+    margin-left: 0;     
+    margin-right: 0;
+    width: 100%;        
+}
+
+.banner h2 {
+    text-align: center;
+}
+
+
+.section-title {
+    text-align: left;      
+    margin-left: 50px;     
+    margin-top: 40px;      
+    margin-bottom: 20px;   
+    color: #333;           
+}
+
+.banner {
+  
+  text-align: left; 
+}
+
+.banner h1, .banner h2 {
+  margin-left: 0;   
+  text-align: left; 
+}
+
+#quiz-section {
+  margin-top: 100px;    
+  margin-bottom: 100px; 
+}
